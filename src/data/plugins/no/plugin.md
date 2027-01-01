@@ -23,7 +23,7 @@ Type `no <text>` in Flow Launcher and press Enter. That is all this plugin does:
 
 ## Getting started
 
-1. Install the plugin with `pm install nostr`.
+1. Install the plugin with `pm install no`.
 2. Open Flow Launcher settings, go to Plugins, then **no**, paste your secret key (`nsec1...`), and save.
 3. Optional: in Settings, Hotkeys, Custom Query Hotkeys, register `no ` (with a trailing space) and assign a key such as `Ctrl+Alt+N`.
 4. Press the hotkey, type your text, and press Enter.
